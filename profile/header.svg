@@ -1,7 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="880" height="220" rx="18" fill="#0a0b10"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
-<rect x="0" y="0" width="880" height="6" fill="url(#g)"/>
-<text x="48" y="92" font-size="46" font-weight="800" fill="#f2f3f7">Mateus Oliveira Nunes</text>
-<text x="50" y="132" font-size="21" fill="#a78bfa">Desenvolvedor Back-end &amp; IA Aplicada</text>
-<text x="50" y="166" font-size="17" fill="#9aa0b4">Graduando em Inteligência Artificial no PIT · Diretor de Pesquisa e Extensão da LigaTech</text>
-<text x="50" y="192" font-size="17" fill="#9aa0b4">Teresina, Piauí</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171233"/><stop offset="1" stop-color="#0a0b10"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+</defs>
+<rect width="880" height="300" rx="18" fill="url(#bg)"/>
+<circle cx="52" cy="48" r="5" fill="#34d399"/>
+<text x="66" y="54" font-size="15" fill="#9aa0b4" font-family="Consolas, monospace">~/DevNunes-tech · online · Teresina, PI</text>
+<text x="48" y="132" font-size="58" font-weight="800" fill="url(#name)">Mateus Nunes</text>
+<rect x="50" y="148" width="120" height="5" rx="2" fill="#a78bfa"/>
+<rect x="178" y="148" width="48" height="5" rx="2" fill="#22d3ee"/>
+<text x="50" y="186" font-size="15" letter-spacing="2" fill="#c4b5fd">INTELIGÊNCIA ARTIFICIAL · PIT / BACK-END &amp; IA APLICADA</text>
+<text x="50" y="226" font-size="17" fill="#34d399" font-family="Consolas, monospace">&gt; construindo IA com impacto social</text>
+<text x="50" y="262" font-size="13" letter-spacing="3" fill="#9aa0b4">BACK-END · DADOS · IA · GEOAI</text>
+<g font-family="Consolas, monospace">
+<rect x="540" y="56" width="308" height="196" rx="12" fill="#0d1117" stroke="#23263a"/>
+<circle cx="562" cy="78" r="6" fill="#ff5f57"/><circle cx="582" cy="78" r="6" fill="#febc2e"/><circle cx="602" cy="78" r="6" fill="#28c840"/>
+<text x="694" y="83" font-size="13" fill="#9aa0b4" text-anchor="middle">mateus.ts</text>
+<text x="562" y="116" font-size="14"><tspan fill="#ff7b72">const</tspan><tspan fill="#f2f3f7"> mateus = {</tspan></text>
+<text x="582" y="140" font-size="14"><tspan fill="#79c0ff">local</tspan><tspan fill="#f2f3f7">: </tspan><tspan fill="#a5d6ff">"Teresina, PI"</tspan><tspan fill="#f2f3f7">,</tspan></text>
+<text x="582" y="164" font-size="14"><tspan fill="#79c0ff">estudo</tspan><tspan fill="#f2f3f7">: </tspan><tspan fill="#a5d6ff">"IA · PIT"</tspan><tspan fill="#f2f3f7">,</tspan></text>
+<text x="582" y="188" font-size="14"><tspan fill="#79c0ff">cargo</tspan><tspan fill="#f2f3f7">: </tspan><tspan fill="#a5d6ff">"Dir. Pesquisa · LigaTech"</tspan><tspan fill="#f2f3f7">,</tspan></text>
+<text x="582" y="212" font-size="14"><tspan fill="#79c0ff">foco</tspan><tspan fill="#f2f3f7">: [</tspan><tspan fill="#a5d6ff">"back-end"</tspan><tspan fill="#f2f3f7">, </tspan><tspan fill="#a5d6ff">"dados"</tspan><tspan fill="#f2f3f7">, </tspan><tspan fill="#a5d6ff">"IA"</tspan><tspan fill="#f2f3f7">],</tspan></text>
+<text x="562" y="236" font-size="14" fill="#f2f3f7">};</text>
+</g>
+</svg>
