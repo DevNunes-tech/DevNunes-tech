@@ -29,8 +29,6 @@
   <img src="profile/project-safecampus.svg" width="49%" alt="SafeCampus" />
   <a href="https://dengue-tracker.vercel.app/"><img src="profile/project-dengue.svg" width="49%" alt="Dengue Tracker" /></a>
   <a href="https://laboratorio-da-parabola.vercel.app/"><img src="profile/project-parabola.svg" width="49%" alt="Laboratório da Parábola" /></a>
-  <a href="https://pesquisa-eleitoral-nu.vercel.app/"><img src="profile/project-eleitoral.svg" width="49%" alt="Pesquisa Eleitoral" /></a>
-  <a href="https://devnunes-tech.github.io/controle-de-gastos/"><img src="profile/project-gastos.svg" width="49%" alt="Controle de Gastos" /></a>
 </p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
