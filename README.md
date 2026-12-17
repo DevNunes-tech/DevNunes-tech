@@ -46,7 +46,7 @@
 <kbd>FastAPI</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>SQLAlchemy</kbd> <kbd>Pydantic</kbd> <kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>MongoDB</kbd>
 
 ◆ **DADOS E IA**<br>
-<kbd>PyTorch</kbd> <kbd>PINNs</kbd> <kbd>Vertex AI</kbd> <kbd>Gemini API</kbd> <kbd>GeoAI</kbd> <kbd>Leaflet</kbd> <kbd>GeoJSON</kbd> <kbd>Streamlit</kbd>
+<kbd>PyTorch</kbd> <kbd>Vertex AI</kbd> <kbd>Gemini API</kbd> <kbd>GeoAI</kbd> <kbd>Leaflet</kbd> <kbd>GeoJSON</kbd> <kbd>Streamlit</kbd>
 
 ◆ **FERRAMENTAS**<br>
 <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>Vercel</kbd> <kbd>n8n</kbd>
