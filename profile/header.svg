@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="880" height="220" rx="18" fill="#0a0b10"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="0" y="0" width="880" height="6" fill="url(#g)"/>
+<text x="48" y="92" font-size="46" font-weight="800" fill="#f2f3f7">Mateus Oliveira Nunes</text>
+<text x="50" y="132" font-size="21" fill="#a78bfa">Desenvolvedor Back-end &amp; IA Aplicada</text>
+<text x="50" y="166" font-size="17" fill="#9aa0b4">Graduando em Inteligência Artificial no PIT · Diretor de Pesquisa e Extensão da LigaTech</text>
+<text x="50" y="192" font-size="17" fill="#9aa0b4">Google Student Ambassador 2026 · Teresina, Piauí</text></svg>
