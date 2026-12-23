@@ -25,9 +25,13 @@
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
 
 <p align="center">
+  <a href="https://clan-war.vercel.app/"><img src="profile/project-clanforge.svg" width="98%" alt="ClanForge — painel de comando de guerra para líderes de clãs, em produção" /></a>
+</p>
+
+<p align="center">
   <a href="https://piaui-for-the-word.vercel.app/"><img src="profile/project-piaui.svg" width="49%" alt="Piauí para o Mundo" /></a>
   <img src="profile/project-safecampus.svg" width="49%" alt="SafeCampus" />
-  <a href="https://dengue-tracker.vercel.app/"><img src="profile/project-dengue.svg" width="49%" alt="Dengue Tracker" /></a>
+  <a href="https://dengue-tracker.vercel.app/"><img src="profile/project-dengue.svg" width="49%" alt="Dengue Tracker — monitoramento colaborativo de focos de dengue, em produção" /></a>
   <a href="https://laboratorio-da-parabola.vercel.app/"><img src="profile/project-parabola.svg" width="49%" alt="Laboratório da Parábola" /></a>
 </p>
 
